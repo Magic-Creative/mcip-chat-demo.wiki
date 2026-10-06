@@ -27,7 +27,7 @@ Four calls against `https://<mcip-host>/api/v1/ext` are the whole API:
    bound to its organization. Ask for the client's name, and — while **Require client
    key** is on — its client key `ss_cli_…` (shown once, at creation or rotation).
 2. Each end user creates a key in MCip (User settings → API key) with
-   **Use for: External system: <your client>**, and pastes it into your
+   **Use for:** `External system: <your client>` — then pastes it into your
    "Connect MCip" screen. Give it an expiry and remind the user to rotate it.
 
 Every request then carries both credentials:
