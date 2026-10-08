@@ -113,6 +113,8 @@ adds the retry loop.
 
 ## Keep reading
 
+- [Live OpenAPI spec (Swagger UI)](https://demo-mcintelligentplus.magiccreative.ai/api/v1/ext/docs)
+  — the MCip demo deployment's interactive spec: every endpoint, request/response and SSE model.
 - [`docs/integration-guide.md`](https://github.com/Magic-Creative/mcip-chat-demo/blob/main/docs/integration-guide.md)
   — every field, error code and edge case (§5 events, §6 errors, §8 retries,
   §11 key storage, §12 limits, §13 example client, §14 FAQ).
